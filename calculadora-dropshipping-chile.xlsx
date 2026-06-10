@@ -1,0 +1,29 @@
+# Calculadora de Precios para Dropshipping con Pago Contra Entrega en Chile
+
+| **Concepto**                | **Valor**                 |
+|-----------------------------|---------------------------|
+| **Costo Producto (CLP):**   | [A1]                     |
+| **Costo de Envío (CLP):**   | [A2]                     |
+| **IVA (19%):**              | =(A1+A2)*0.19            |
+| **Publicidad (CLP):**       | [A3]                     |
+| **Otros Costos (CLP):**     | [A4]                     |
+| **Subtotal:**               | =SUMA(A1:A4)+(A1+A2)*0.19|
+| **Comisiones (%):**         | [A5]                     |
+| **Comisión Valor (CLP):**   | =Subtotal*A5             |
+| **Total Costos:**           | =Subtotal+Comisión Valor |
+| **Margen Deseado (%):**     | [A6]                     |
+| **Tasa Devoluciones (%):**  | [A7]                     |
+| **Factores (%)**            | =(1-A6)*(1-A7)           |
+| **Precio Final:**           | =TotalCostos/Factores    |
+
+---
+
+### **Instrucciones para el uso:**
+1. **Completa los valores:** Ingresa los costos y porcentajes en las celdas correspondientes.
+2. **Margen Deseado:** Define el porcentaje de ganancia que deseas obtener (por ejemplo, 30% se ingresa como `0.3`).
+3. **Tasa de Devoluciones:** Calcula el riesgo de pérdida por rechazo o devolución (por ejemplo, 10% se ingresa como `0.1`).
+4. **Revisa los resultados:** El campo "Precio Final" te dará el monto que debes cobrar por producto.
+
+---
+
+¡Si necesitas ayuda adicional o quieres personalizar la plantilla, no dudes en decirme!
